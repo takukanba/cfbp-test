@@ -1,0 +1,6 @@
+# 研究ノート・Instagram 自動公開の仕組み（Claude用）
+- このフォルダはJekyllによりWebサイトには公開されない（先頭が _ のため）。ただしGitHubのリポジトリでは見える。
+- 作業場所が消えたら: git clone 後に `bash _ops/restore.sh`
+- 作業したら: `bash _ops/sync.sh`
+- 毎日21時: publish.py N → stage.sh N → Windsor.ai create_carousel_post（instagram, takukanba）
+- 決定事項の正本: Google Docs「研究ノート｜候補リストと下書き…」17.、AI作業ログ
