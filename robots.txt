@@ -3,3 +3,5 @@ Allow: /ig/
 
 User-agent: *
 Disallow: /ig/
+
+Sitemap: https://takukanba.com/sitemap.xml
