@@ -49,6 +49,48 @@ h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:500;font-siz
 .foot p{margin:4px 0}
 .brand{display:flex;align-items:center;gap:10px}.brand .mark{width:40px;height:40px;flex:none}.brand .bt{display:block}.nav-cta{white-space:nowrap;flex:none}@media (max-width:400px){.brand .mark{width:32px;height:32px}.brand{gap:8px}}
 .sprout{margin:0 0 24px;background:var(--sage-soft);border-radius:24px;display:flex;justify-content:center;padding:8px}.sprout img{display:block;width:100%;max-width:340px;height:auto}
+
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.num{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:16px 14px;text-align:center;line-height:1.5}
+.num small{display:block;font-size:12px;color:var(--sub);letter-spacing:.06em}
+.num b{display:block;font-family:"Hiragino Mincho ProN",Georgia,serif;font-weight:500;font-size:34px;color:var(--accent);line-height:1.2}
+.num b i{font-style:normal;font-size:14px;color:var(--ink);margin-left:2px}
+.num span{display:block;font-size:12px;color:var(--sub);margin-top:4px}
+.fig{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:16px 14px;margin:16px 0}
+.fig h3{font-size:15px;margin:0 0 4px;line-height:1.6}
+.fig p.cap{font-size:12.5px;color:var(--sub);margin:0 0 12px;line-height:1.7}
+.grp{margin:0 0 14px}
+.grp:last-child{margin-bottom:0}
+.grp .gh{display:flex;align-items:baseline;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:4px}
+.grp .gh em{font-style:normal;font-weight:400;color:var(--sub);font-size:12px}
+.grp .bar{height:8px;border-radius:99px;background:var(--soft);overflow:hidden;margin-bottom:8px}
+.grp .bar i{display:block;height:100%;border-radius:99px;background:var(--sage)}
+.chipsx{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.chipsx li{font-size:12.5px;line-height:1.5;background:var(--sage-soft);border-radius:99px;padding:3px 10px}
+.mx{width:100%;border-collapse:collapse;font-size:12.5px;line-height:1.5}
+.mx th,.mx td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:center}
+.mx th:first-child,.mx td:first-child{text-align:left;font-weight:400}
+.mx thead th{font-size:11.5px;color:var(--sub);font-weight:600;vertical-align:bottom}
+.mx thead th small{display:block;font-weight:400}
+.mx td.on::before{content:"";display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--accent);vertical-align:middle}
+.mx td.off::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--line);vertical-align:middle}
+.mx tfoot td{font-weight:600;border-bottom:0}
+.flow{list-style:none;margin:16px 0;padding:0;counter-reset:f}
+.flow li{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:14px 16px 14px 56px;margin-bottom:22px;counter-increment:f}
+.flow li::before{content:counter(f);position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:600;display:flex;align-items:center;justify-content:center;font-size:15px}
+.flow li::after{content:"";position:absolute;left:50%;bottom:-17px;margin-left:-6px;border:6px solid transparent;border-top-color:var(--sage)}
+.flow li:last-child{margin-bottom:0}.flow li:last-child::after{display:none}
+.flow b{display:block}.flow span{display:block;font-size:14px;color:var(--sub);line-height:1.8}
+.ex{margin:0}
+.ex .row{display:grid;grid-template-columns:7.5em 1fr;gap:8px;align-items:center;margin-bottom:10px;font-size:12.5px;line-height:1.4}
+.ex .bars i{display:block;height:9px;border-radius:99px;margin:2px 0}
+.ex .bars i.a{background:#d9c7b3}.ex .bars i.b{background:var(--accent)}
+.lg{display:flex;gap:14px;font-size:12px;color:var(--sub);margin-bottom:10px}
+.lg i{display:inline-block;width:18px;height:8px;border-radius:99px;vertical-align:middle;margin-right:4px}
+.area{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:16px 18px;margin-bottom:12px}
+.area h3{margin:0 0 4px;font-size:16px}
+.area p{margin:0 0 6px;font-size:14.5px;line-height:1.85}
+.area p.sc{font-size:13.5px;color:var(--sub);background:var(--sage-soft);border-radius:14px;padding:8px 12px;margin:8px 0 0}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QZ8GDL5XGT"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QZ8GDL5XGT');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('mailto:')===0)gtag('event','contact_mail_click');else if(h.indexOf('#contact')>-1)gtag('event','contact_button_click');});</script>
@@ -60,24 +102,44 @@ h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:500;font-siz
 <h1>ことばと学びの<br>基礎レッスン</h1>
 <p class="lead">ことば、やりとり、遊び、読み書きや数、身の回りのこと。学びと生活の土台になる力を、お子さんの好きなことを使って練習するレッスンです。保護者の方にも同席していただき、ご家庭で続ける関わり方も一緒に練習します。</p>
 <h2>レッスンで扱う範囲</h2>
-<p>ABLLS-R（エイブルズ）とVB-MAPP（VBマップ）に含まれる内容は、すべてレッスンの対象です。ABLLS-Rは25の領域・544の項目、VB-MAPPは16の領域・170の項目（おおむね4歳ごろまでの発達の目安）で、お子さんが今できていることを確かめます。</p>
-<ul>
-<li><b>ことば・やりとり</b>：ほしい物を伝える、物の名前を言う、聞いてわかる、音やことばをまねる、質問に答える、会話をする。</li>
-<li><b>学びの土台</b>：大人と一緒に取り組む、動きをまねる、見て合わせる・見分ける、覚えたことをほかの場面でも使う。</li>
-<li><b>遊び・人との関わり</b>：ひとりで遊ぶ、友だちや大人と遊ぶ、集団の中で話を聞く、園や教室の流れに沿って動く。</li>
-<li><b>読み・書き・数</b>：文字を読む、書く、数える、かんたんな計算。</li>
-<li><b>身の回りのこと</b>：着替え、食事、身だしなみ、トイレ。</li>
-<li><b>体の動き</b>：走る・跳ぶなどの大きな動き、つまむ・はさみを使うなどの手先の動き。</li>
-</ul>
-<p class="note">このうち、どこから始めるかは、お子さんが今できていることを確かめてから、保護者の方と決めます。一度にすべてを練習するわけではありません。</p>
+<p>ABLLS-R（エイブルズ）とVB-MAPP（VBマップ）に含まれる内容は、すべてレッスンの対象です。どちらも、お子さんが今できていることを細かい項目で確かめるための道具で、診断をするためのものではありません。</p>
+<div class="nums">
+<div class="num"><small>ABLLS-R</small><b>25<i>領域</i></b><b>544<i>項目</i></b><span>ことば・学習・身の回り・体の動き</span></div>
+<div class="num"><small>VB-MAPP</small><b>16<i>領域</i></b><b>170<i>項目</i></b><span>0〜48か月ごろの発達の目安</span></div>
+</div>
+<div class="fig">
+<h3>ABLLS-Rの25領域</h3>
+<p class="cap">4つのまとまりに分かれています。各領域の中で、項目はかんたんなものから順に並んでいます。領域名は、保護者の方に伝わりやすいことばに言いかえています。</p>
+<div class="grp"><div class="gh"><span>学びの土台になる力</span><em>15領域</em></div><div class="bar"><i style="width:60%"></i></div><ul class="chipsx"><li>大人と一緒に取り組む</li><li>見て合わせる・見分ける</li><li>聞いてわかる</li><li>動きをまねる</li><li>音やことばをまねる</li><li>ほしい物を伝える</li><li>物の名前を言う</li><li>ことばでやりとりする</li><li>自分から声を出す</li><li>文の組み立て</li><li>遊び・余暇</li><li>人との関わり</li><li>集団での学習</li><li>教室の流れに沿う</li><li>ほかの場面でも使う</li></ul></div><div class="grp"><div class="gh"><span>読み・書き・数</span><em>4領域</em></div><div class="bar"><i style="width:16%"></i></div><ul class="chipsx"><li>読む</li><li>算数</li><li>書く</li><li>つづり</li></ul></div><div class="grp"><div class="gh"><span>身の回りのこと</span><em>4領域</em></div><div class="bar"><i style="width:16%"></i></div><ul class="chipsx"><li>着替え</li><li>食事</li><li>身だしなみ</li><li>トイレ</li></ul></div><div class="grp"><div class="gh"><span>体の動き</span><em>2領域</em></div><div class="bar"><i style="width:8%"></i></div><ul class="chipsx"><li>大きな動き</li><li>手先の動き</li></ul></div>
+</div>
+<div class="fig">
+<h3>VB-MAPPの16領域と3つの段階</h3>
+<p class="cap">発達の目安をもとに、3つの段階で確かめます。色のついた丸が、その段階で確かめる領域です。</p>
+<table class="mx">
+<thead><tr><th>領域</th><th>段階1<small>0〜18か月</small></th><th>段階2<small>18〜30か月</small></th><th>段階3<small>30〜48か月</small></th></tr></thead>
+<tbody><tr><td>ほしい物を伝える</td><td class="on"></td><td class="on"></td><td class="on"></td></tr><tr><td>物の名前を言う</td><td class="on"></td><td class="on"></td><td class="on"></td></tr><tr><td>聞いてわかる</td><td class="on"></td><td class="on"></td><td class="on"></td></tr><tr><td>見て合わせる・見分ける</td><td class="on"></td><td class="on"></td><td class="on"></td></tr><tr><td>ひとりで遊ぶ</td><td class="on"></td><td class="on"></td><td class="on"></td></tr><tr><td>人と関わる・一緒に遊ぶ</td><td class="on"></td><td class="on"></td><td class="on"></td></tr><tr><td>動きをまねる</td><td class="on"></td><td class="on"></td><td class="off"></td></tr><tr><td>音やことばをまねる</td><td class="on"></td><td class="on"></td><td class="off"></td></tr><tr><td>自分から声を出す</td><td class="on"></td><td class="off"></td><td class="off"></td></tr><tr><td>特徴や仲間で選ぶ</td><td class="off"></td><td class="on"></td><td class="on"></td></tr><tr><td>ことばでやりとりする</td><td class="off"></td><td class="on"></td><td class="on"></td></tr><tr><td>集団・教室で過ごす</td><td class="off"></td><td class="on"></td><td class="on"></td></tr><tr><td>ことばを組み立てる</td><td class="off"></td><td class="on"></td><td class="on"></td></tr><tr><td>読む</td><td class="off"></td><td class="off"></td><td class="on"></td></tr><tr><td>書く</td><td class="off"></td><td class="off"></td><td class="on"></td></tr><tr><td>数</td><td class="off"></td><td class="off"></td><td class="on"></td></tr></tbody>
+<tfoot><tr><td>項目の数</td><td>45</td><td>60</td><td>65</td></tr></tfoot>
+</table>
+<p class="cap" style="margin:12px 0 0">このほかに、新しいことを学ぶうえで妨げになっていること（24項目）と、集団の場へ移るときの準備（18項目）も確かめます。月齢は発達の目安で、お子さんの年齢で区切るものではありません。</p>
+</div>
+<h2>分野ごとの内容</h2>
+<p>2つの道具に含まれる内容を、6つの分野に分けてご紹介します。</p>
+<div class="area"><h3>ことば・やりとり</h3><p><b>ほしい物を伝える、物の名前を言う、聞いてわかる、音やことばをまねる、質問に答える、会話をする。</b></p><p>ことばは「言える単語の数」だけでなく、どんな場面で使えるかを分けて確かめます。たとえば「りんご」と言えても、ほしいときに自分から言えるか、見たときに名前を言えるか、「何を食べたい？」に答えられるかは、それぞれ別の力として見ます。</p><p class="sc">家での場面：おやつの前に少し待つ／絵本を見ながら名前を言い合う／「どっちがいい？」と聞く</p></div><div class="area"><h3>学びの土台</h3><p><b>大人と一緒に取り組む、動きをまねる、見て合わせる・見分ける、覚えたことをほかの場面でも使う。</b></p><p>新しいことを覚えるときの入口になる力です。まねができると、大人の見本から学べるようになります。同じ物を合わせる、形や絵で分けるといった力は、あとの読み書きや数にもつながります。</p><p class="sc">家での場面：手遊びをまねる／洗濯物の靴下を合わせる／おもちゃを種類ごとに片づける</p></div><div class="area"><h3>遊び・人との関わり</h3><p><b>ひとりで遊ぶ、友だちや大人と遊ぶ、集団の中で話を聞く、園や教室の流れに沿って動く。</b></p><p>遊びの幅が広がると、ひとりで過ごせる時間と、人と一緒に楽しめる時間の両方が増えます。園や学校での過ごし方も、ここで確かめます。</p><p class="sc">家での場面：順番にボールを転がす／きょうだいと同じ遊びをする／「おしまい」で次の活動へ移る</p></div><div class="area"><h3>読み・書き・数</h3><p><b>文字を読む、書く、数える、かんたんな計算。</b></p><p>就学の前後に必要になる力です。文字や数字そのものより前に、見分ける力や、鉛筆を持って線を引く力から確かめることもあります。</p><p class="sc">家での場面：自分の名前の文字を見つける／おやつを数える／線をなぞる</p></div><div class="area"><h3>身の回りのこと</h3><p><b>着替え、食事、身だしなみ、トイレ。</b></p><p>毎日くり返す場面なので、練習の機会が多い分野です。ひとつの動作を小さなステップに分け、どこまで自分でできているかを確かめます。</p><p class="sc">家での場面：ズボンを上げる最後のところだけ自分でする／スプーンですくう／手を洗う</p></div><div class="area"><h3>体の動き</h3><p><b>走る・跳ぶなどの大きな動き、つまむ・はさみを使うなどの手先の動き。</b></p><p>遊びや身の回りのこと、書くことの土台になります。</p><p class="sc">家での場面：ボールを投げる・受ける／洗濯ばさみをつまむ／シールを貼る</p></div>
+<p class="note">このうち、どこから始めるかは、お子さんが今できていることを確かめてから、保護者の方と決めます。一度にすべてを練習するわけではありません。家での場面は一例で、実際の内容はお子さんごとに変わります。</p>
 <h2>レッスンの進め方</h2>
-<ol>
-<li><b>今できていることを確かめる</b>：ABLLS-R（エイブルズ）やVB-MAPP（VBマップ）という評価の道具を使います。診断をするためのものではありません。</li>
-<li><b>目標を一緒に決める</b>：お子さんに合う目標を、保護者の方と決めます。</li>
-<li><b>お子さんと練習する</b>：好きな遊びや市販の絵本を使うこともあります。</li>
-<li><b>ご家庭での関わり方を練習する</b>：レッスンで試したことを、毎日の場面で続けられる形にします。</li>
-<li><b>時間をおいて確かめる</b>：同じ項目でもう一度確かめると、伸びた部分が分かります。</li>
+<ol class="flow">
+<li><b>今できていることを確かめる</b><span>ABLLS-RやVB-MAPPを使い、遊びの中での様子と、保護者の方からのお話をもとに確かめます。すべての項目を一度に確かめるとは限りません。</span></li>
+<li><b>目標を一緒に決める</b><span>確かめた結果とご家庭の希望から、今取り組む目標をしぼります。</span></li>
+<li><b>お子さんと練習する</b><span>好きな遊びや市販の絵本、目標に合わせた教材を使います。</span></li>
+<li><b>ご家庭での関わり方を練習する</b><span>レッスンで試したことを、毎日の場面で短い時間で続けられる形にします。</span></li>
+<li><b>時間をおいて確かめる</b><span>同じ項目でもう一度確かめ、伸びた部分と、次の目標を一緒に見ます。</span></li>
 </ol>
+<div class="fig">
+<h3>伸びた部分の見え方（架空の例）</h3>
+<p class="cap">時間をおいて同じ項目で確かめると、分野ごとの変化が並べて見えます。下の図は説明のための架空の例で、実際のお子さんの記録ではありません。変化の大きさや速さは、お子さんごとに違います。</p>
+<div class="lg"><span><i style="background:#d9c7b3"></i>はじめ</span><span><i style="background:var(--accent)"></i>数か月後</span></div>
+<div class="ex"><div class="row"><span>ほしい物を伝える</span><div class="bars"><i class="a" style="width:30%"></i><i class="b" style="width:70%"></i></div></div><div class="row"><span>聞いてわかる</span><div class="bars"><i class="a" style="width:40%"></i><i class="b" style="width:65%"></i></div></div><div class="row"><span>動きをまねる</span><div class="bars"><i class="a" style="width:55%"></i><i class="b" style="width:85%"></i></div></div><div class="row"><span>見て合わせる</span><div class="bars"><i class="a" style="width:60%"></i><i class="b" style="width:90%"></i></div></div><div class="row"><span>ひとりで遊ぶ</span><div class="bars"><i class="a" style="width:35%"></i><i class="b" style="width:50%"></i></div></div></div>
+</div>
 <h2>大切にしていること</h2>
 <p>座っていられることや、最後まで聞けることを、参加の条件にはしません。お子さんの「いや」というサインを大切にし、嫌がることを無理に続けたり、怖がらせたりする方法は使いません。</p>
 <h2>受け方と料金</h2>
