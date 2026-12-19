@@ -5,3 +5,4 @@
 - 毎日21時: publish.py N → stage.sh N → Windsor.ai create_carousel_post（instagram, takukanba）
 - 決定事項の正本: Google Docs「研究ノート｜候補リストと下書き…」17.、AI作業ログ
 - 2026-12-19追加（集客改善）: 研究ノートを新しく公開するときは、①記事の<head>に og:* と Article の構造化データを入れる（no6.html を手本に）②前の号に「次のノート」リンクを足す ③sitemap.xml に <url> を1行足す（publish.py は sitemap を更新しない）。困りごと別ページは /soudan/ に置く。
+- 2026-12-19追加（計測）: 全ページの</head>直前にGoogleアナリティクス（G-QZ8GDL5XGT）のタグ、フッターに利用の一文を入れている。新しいページ・研究ノートの新号にも同じ2つを入れる（no6.html を手本に）。index.html の google-site-verification のmetaタグは消さない。
