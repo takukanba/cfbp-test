@@ -13,3 +13,8 @@
 - 研究ノートの本文の最後（.back の前）に「あわせて読む：/autism-aba.html」の1行を入れる。
 - 困りごとページは /soudan/ に置く（kirikae-kanshaku.html、kotoba.html）。新しいページを足したら sitemap.xml とフッターにも足す。
 - autism-aba.html は出典つきの解説ページ。数字や出典を足すときは、書誌を確認してから。
+
+## 2026-12-19 追記（Claude・Instagram連携）
+- Instagramプロフィールに貼るURL: https://takukanba.com/links.html?utm_source=instagram&utm_medium=social&utm_campaign=bio （links.html は /research/ の一番上のノートを自動で「最新」に表示する）
+- 新しい研究ノートには、.back の直前に `<p class="note igline">このノートは、Instagram（@takukanba）でも…</p>` を入れる（no6.html を手本に）。フッター末尾にも Instagram（@takukanba）リンクを入れる。
+- DMでの個別相談は受けない（ページにも明記）。
