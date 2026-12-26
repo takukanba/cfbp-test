@@ -18,3 +18,7 @@
 - Instagramプロフィールに貼るURL: https://takukanba.com/links.html?utm_source=instagram&utm_medium=social&utm_campaign=bio （links.html は /research/ の一番上のノートを自動で「最新」に表示する）
 - 新しい研究ノートには、.back の直前に `<p class="note igline">このノートは、Instagram（@takukanba）でも…</p>` を入れる（no6.html を手本に）。フッター末尾にも Instagram（@takukanba）リンクを入れる。
 - DMでの個別相談は受けない（ページにも明記）。
+
+## 2026-12-27 追記（区ページのまとめ）
+- 横浜市18区のページは area/yokohama.html の1枚にまとめた。area/ の18区のファイルは転送用なので、2027年12月までは消さない。gen_area.py は動かさない（18区の古いページが作り直されるため）。
+- 県内32市町村の相談先は area/kanagawa-ken.html、公的データは area/kanagawa-data.html。
