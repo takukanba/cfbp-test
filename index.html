@@ -151,18 +151,10 @@ a{color:var(--accent)}
 .motto{margin:-8px 0 16px;color:var(--sage);font-weight:600;font-size:15px}.contact .use{margin:10px auto 26px;max-width:520px}
 .subnav{display:none}.nav a{white-space:nowrap}@media (max-width:640px){.subnav{display:flex;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}.subnav a{flex:1;text-align:center;padding:10px 2px;font-size:14px;font-weight:600;line-height:1.6;text-decoration:none;color:var(--ink);white-space:nowrap}.subnav a+a{border-left:1px solid var(--line)}}@media (min-width:641px) and (max-width:1000px){.nav a:not(.nav-cta):not(.rd){display:none}}
 .cards .more{margin:14px 0 0}.guidebtn{margin:22px 0 0}
-/* scroll reveal (2026-12-27) */
-html.rv .rv-i{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--rv-d,0ms);will-change:opacity,transform}
-html.rv .rv-i.rv-on{opacity:1;transform:none}
-html.rv .hero .photo.rv-i{transform:translateY(24px) scale(.98)}
-html.rv .hero .photo.rv-i.rv-on{transform:none}
-@keyframes rvFloat{0%,100%{transform:translate(0,0)}50%{transform:translate(10px,-14px)}}
-html.rv .hero .blob{animation:rvFloat 14s ease-in-out infinite}
-html.rv .hero .blob.b2{animation-duration:18s;animation-direction:reverse}
-@media (prefers-reduced-motion:reduce){html.rv .rv-i{opacity:1;transform:none;transition:none}html.rv .hero .blob{animation:none}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QZ8GDL5XGT"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QZ8GDL5XGT');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('mailto:')===0)gtag('event','contact_mail_click');else if(h.indexOf('#contact')>-1)gtag('event','contact_button_click');});</script>
+<link rel="stylesheet" href="/motion.css">
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="#top"><svg class="mark" viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="70" fill="#e8efe6" stroke="#6f8f72" stroke-width="5"/><path d="M40 112 Q75 102 110 112" fill="none" stroke="#d8cbbb" stroke-width="5" stroke-linecap="round"/><path d="M75 110 L75 60" stroke="#6f8f72" stroke-width="5" stroke-linecap="round"/><path d="M74 82 C68 72 60 52 40 52 C37 65 54 82 74 82 Z" fill="none" stroke="#6f8f72" stroke-width="5" stroke-linejoin="round"/><path d="M74 66 C77 59 92 32 112 32 C116 46 94 67 74 66 Z" fill="#f5e3d7" stroke="#b8643f" stroke-width="5" stroke-linejoin="round"/></svg><span class="bt"><b>Child &amp; Family Behavior Practice</b><small>こどもと家族の行動相談室</small></span></a><nav class="nav"><a href="#services">サービス</a><a href="#program">3か月の流れ</a><a href="#fee">料金</a><a class="rd" href="guide/">場面別ガイド</a><a class="rd" href="kangaekata/">支援の考え方</a><a class="rd" href="research/">研究ノート</a><a class="nav-cta" href="#contact">相談する</a></nav></div></header>
@@ -208,15 +200,6 @@ html.rv .hero .blob.b2{animation-duration:18s;animation-direction:reverse}
 <p class="foot-copy">© Child &amp; Family Behavior Practice</p>
 <p class="foot-ga" style="font-size:12px">このサイトでは、アクセス状況を知るためにGoogleアナリティクスを使っています。</p></div></footer>
 <div class="mobilebar"><a class="s" href="#program">3か月の流れ</a><a class="p" href="#contact">無料で相談</a></div>
-<script>(function(){var d=document,h=d.documentElement;if(!('IntersectionObserver' in window)||(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches))return;
-var G='.cards,.topics,.timeline,.chips,.btns,.stages,.nextsteps',els=[];
-function add(e){if(e.classList.contains('blob')||e.tagName==='SCRIPT'||e.tagName==='STYLE')return;if(e.matches(G)&&e.children.length){for(var i=0;i<e.children.length;i++)els.push(e.children[i]);}else els.push(e);}
-d.querySelectorAll('.hero .wrap > *, .sec .wrap > *').forEach(add);
-els.forEach(function(e){e.classList.add('rv-i');});h.classList.add('rv');
-var io=new IntersectionObserver(function(es){var n=0;es.forEach(function(x){if(!x.isIntersecting)return;var e=x.target;e.style.setProperty('--rv-d',Math.min(n++,6)*70+'ms');e.classList.add('rv-on');io.unobserve(e);});},{rootMargin:'0px 0px -8% 0px',threshold:.08});
-els.forEach(function(e){io.observe(e);});
-setTimeout(function(){els.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)e.classList.add('rv-on');});},1500);
-})();
-</script>
+<script src="/motion.js"></script>
 </body>
 </html>

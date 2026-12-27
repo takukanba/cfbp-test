@@ -1,0 +1,10 @@
+/* 動き（スクロールで現れる表示）。全ページ共通。強さを変えるときはこのファイルだけ直す。2026-12-27 */
+html.rv .rv-i{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--rv-d,0ms);will-change:opacity,transform}
+html.rv .rv-i.rv-on{opacity:1;transform:none}
+html.rv .hero .photo.rv-i{transform:translateY(24px) scale(.98)}
+html.rv .hero .photo.rv-i.rv-on{transform:none}
+@keyframes rvFloat{0%,100%{transform:translate(0,0)}50%{transform:translate(10px,-14px)}}
+html.rv .hero .blob{animation:rvFloat 14s ease-in-out infinite}
+html.rv .hero .blob.b2{animation-duration:18s;animation-direction:reverse}
+@media (prefers-reduced-motion:reduce){html.rv .rv-i{opacity:1;transform:none;transition:none}html.rv .hero .blob{animation:none}}
+@media print{html.rv .rv-i{opacity:1!important;transform:none!important}}
