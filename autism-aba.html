@@ -187,6 +187,9 @@ sup a{text-decoration:none;font-size:11px}
 .tk li:last-child{border-bottom:1px solid var(--line)}
 .tk li::before{content:counter(k);position:absolute;left:0;top:14px;width:30px;height:30px;border-radius:50%;background:var(--sage-soft);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:15px}
 .three{background:var(--sage-soft);border-radius:20px;padding:18px 20px;margin:28px 0 12px}.three h3{margin:0 0 6px;font-size:16px}.three ol{margin:0;padding-left:1.3em}.three li{margin-bottom:6px;line-height:1.85}
+.pic{margin:20px 0;border-radius:20px;overflow:hidden;background:#fdf9f4;border:1px solid var(--line)}.pic img{display:block;width:100%;height:auto}
+.pic figcaption{display:grid;gap:4px;padding:10px 8px 12px;font-size:13px;line-height:1.6;color:var(--sub);text-align:center}.pic figcaption b{display:block;color:var(--ink);font-size:14px}
+h2[id],h3[id],li[id]{scroll-margin-top:84px}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QZ8GDL5XGT"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QZ8GDL5XGT');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('mailto:')===0)gtag('event','contact_mail_click');else if(h.indexOf('#contact')>-1)gtag('event','contact_button_click');});</script>
@@ -197,8 +200,9 @@ sup a{text-decoration:none;font-size:11px}
 <main><div class="wrap">
 <p class="eyebrow"><a href="/kangaekata/" style="color:inherit">支援の考え方</a> ｜ 自閉スペクトラム症とABA</p>
 <h1>ABA（応用行動分析学）とは<br>自閉スペクトラム症への効果・歴史・批判・日本の現状</h1>
-<p class="meta">神庭 拓也（かんば たくや） ｜ 2026年12月19日</p>
+<p class="meta">神庭 拓也（かんば たくや） ｜ 2026年12月19日 <span style="white-space:nowrap">（2026年12月29日 更新）</span></p>
 <p class="lead">自閉スペクトラム症（ASD）とは何か。ABA（応用行動分析学）はどこから来て、いまどこにいて、どこへ向かっているのか。研究で示されている効果と、支持されている理由、批判されてきた歴史、そして世界の国々での広がりを、出典を示しながらまとめました。</p>
+<figure class="pic"><img src="/img/aba/aba-look.webp" alt="木の電車で遊ぶ子どもと、となりに座って静かに見ている大人" width="1080" height="720"></figure>
 <p class="note">このページは情報をお伝えするためのもので、診断や治療の助言ではありません。診断は医師が行います。お子さんのことで心配があるときは、かかりつけ医や、お住まいの地域の相談窓口にご相談ください。</p>
 <section class="go" aria-label="はじめの問いと、30分で読む順番">
 <div class="gq"><small class="t">はじめの問い</small><br>ABA（応用行動分析学）と聞いて、どんなものを思い浮かべますか。読む前の印象を、ひとこと書いてみてください。</div>
@@ -235,6 +239,7 @@ sup a{text-decoration:none;font-size:11px}
 
 <h2 id="aba">2. ABAとは</h2>
 <p>ABA（Applied Behavior Analysis：応用行動分析学）は、行動を「その人の性格や障害」ではなく、「まわりの環境との関係」で理解しようとする学問です。行動の前に何があり、行動のあとに何が起きたかを観察し、環境のほうを変えることで、本人にとって大切な行動を増やしていきます。</p>
+<figure class="pic"><img src="/img/aba/aba-before-after.webp" alt="3つの場面。積み木で遊ぶ子どもに、大人が指を1本立てて声をかける。子どもが積み木を箱にしまう。2人で並んで絵本を読む" width="1080" height="518" loading="lazy"><figcaption style="grid-template-columns:repeat(3,1fr)"><span><b>前</b>「あと1回」と伝える</span><span><b>行動</b>積み木をしまう</span><span><b>あと</b>一緒に絵本を読む</span></figcaption></figure>
 <p>ABAは自閉症のためだけのものではありません。教育、医療、スポーツ、職場の安全など、人の行動が関わる分野で広く使われています。また、ABAは「ひとつの決まった訓練法」ではなく、考え方と方法の集まりです。机に向かって練習する方法も、遊びの中で教える方法も、困った行動の理由を調べる方法も、ABAにふくまれます。</p>
 <div class="fig">
 <h3>ABAを形づくる7つの条件（1968年）</h3>
@@ -358,6 +363,7 @@ sup a{text-decoration:none;font-size:11px}
 <p>また、当事者や神経多様性（ニューロダイバーシティ）の立場からは、「ふつうに見えること」を目標にしていないか、害のないくり返しの行動までやめさせていないか、長時間の訓練が子どもの負担になっていないか、という声が上がっています<sup><a href="#s6">[6]</a></sup>。</p>
 <p>研究の質についても、厳しい目が向けられています。幼い子どもへの支援の研究をまとめた2020年の大きな分析では、研究の質を問わなければ、行動的な方法、発達的な方法、NDBIのいずれにも良い結果が見られました。けれども、くじ引きで分けた研究だけに絞ると、良い結果が残ったのは発達的な方法とNDBIでした。行動的な方法は、くじ引きの研究が少なすぎて、効果を計算できませんでした。評価する人の思いこみが入りにくい研究だけに絞ると、どの方法でも、はっきりした効果は確かめられていません<sup><a href="#s8">[8]</a></sup>。</p>
 <p>2023年の更新版では、くじ引きの研究だけに絞っても、行動的な方法で、気持ちや困った行動の面に良い結果が見られました。ただし、その多くは、支援を受けたことを知っている保護者や先生の報告によるものです<sup><a href="#s37">[37]</a></sup>。</p>
+<figure class="pic"><img src="/img/aba/aba-table-to-play.webp" alt="2つの場面。低い机で、大人が子どもにりんごの絵カードを見せる。床に座った子どもが、大人の持つ木の車とくまのぬいぐるみから、車を指さして選ぶ" width="1080" height="526" loading="lazy"><figcaption style="grid-template-columns:repeat(2,1fr)"><span><b>机の上で</b>大人が見せて教える</span><span><b>遊びの中で</b>子どもが選ぶところから</span></figcaption></figure>
 <div class="fig">
 <h3>何が変わってきたか</h3>
 <p class="cap">下の表は、文献<sup><a href="#s5">[5]</a></sup><sup><a href="#s6">[6]</a></sup><sup><a href="#s7">[7]</a></sup>をもとにした、このページの筆者による整理です。すべての実践が右側に移ったという意味ではありません。</p>
@@ -436,6 +442,7 @@ sup a{text-decoration:none;font-size:11px}
 <p>行動分析の専門職についての国の資格はなく、どのくらいABAを学んだ人が支援にあたるかは、事業所によって違います。支援を選ぶときは、だれが方法を決めているのか、記録をとっているのか、外からの助言（スーパービジョン）を受けているのかを、たずねてみることをおすすめします。</p>
 
 <h2 id="mine">8. 私が考えるABA</h2>
+<figure class="pic"><img src="/img/aba/aba-together.webp" alt="机にノートを開いて、保護者と支援者が話し合う。その奥で、子どもが電車のおもちゃで遊んでいる" width="1080" height="720" loading="lazy"></figure>
 <div class="mine">
 <p>私は、児童発達支援・放課後等デイサービスの現場で約10年、子どもの行動支援と保護者支援に携わってきました。その中で、ABAを次のように考えています。</p>
 <p><b>行動には、その子なりの理由がある。</b>叱る・我慢させるより先に、何がきっかけで、何がその行動を続けさせているのかを、一緒に見ます。原因を決めつけず、観察した事実と記録をもとに考えます。</p>
