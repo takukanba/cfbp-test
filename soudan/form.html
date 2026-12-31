@@ -58,6 +58,17 @@ textarea:focus-visible{outline:3px solid #b8643f;outline-offset:2px}
 .btn.s{background:var(--paper);color:var(--ink);border:1.5px solid var(--line);font-size:16px;padding:12px 20px}
 .btn:focus-visible{outline:3px solid #3b3330;outline-offset:2px}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:15px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:8px 0}
+h2{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-weight:500;font-size:21px;line-height:1.5;margin:32px 0 10px;scroll-margin-top:16px}
+.price{font-weight:600;font-size:19px;color:var(--accent);margin:0 0 8px}
+.flow{list-style:none;counter-reset:s;margin:0 0 26px;padding:0}
+.flow li{counter-increment:s;position:relative;padding:0 0 16px 48px}
+.flow li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:15px;top:34px;bottom:2px;width:2px;background:var(--line)}
+.flow b{display:block}.flow span{color:var(--sub);font-size:15px;line-height:1.75;display:block}
+.more,.faq details{border:1.5px solid var(--line);border-radius:14px;background:var(--paper);padding:0 16px;margin:12px 0}
+.more summary,.faq summary{cursor:pointer;font-weight:600;padding:13px 0;line-height:1.6}
+.more fieldset:first-child{border-top:0;padding-top:6px}
+summary:focus-visible{outline:3px solid #b8643f;outline-offset:2px}
 .foot{padding:24px 0 32px;font-size:13px;color:var(--sub);text-align:center}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QZ8GDL5XGT"></script>
@@ -67,42 +78,71 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:15px;back
 <header class="top"><div class="wrap"><a class="brand" href="/"><svg viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="70" fill="#e8efe6" stroke="#6f8f72" stroke-width="5"/><path d="M40 112 Q75 102 110 112" fill="none" stroke="#d8cbbb" stroke-width="5" stroke-linecap="round"/><path d="M75 110 L75 60" stroke="#6f8f72" stroke-width="5" stroke-linecap="round"/><path d="M74 82 C68 72 60 52 40 52 C37 65 54 82 74 82 Z" fill="none" stroke="#6f8f72" stroke-width="5" stroke-linejoin="round"/><path d="M74 66 C77 59 92 32 112 32 C116 46 94 67 74 66 Z" fill="#f5e3d7" stroke="#b8643f" stroke-width="5" stroke-linejoin="round"/></svg><span><b>Child &amp; Family Behavior Practice</b><small>こどもと家族の行動相談室</small></span></a></div></header>
 <main><div class="wrap">
 <h1>無料相談のお申し込み</h1>
-<p>あてはまるものを選ぶだけで、相談のメールができます。15〜20分の無料相談です。24時間以内にお返事します。</p>
-<p class="sub">急ぎの対応はできません。けがや命の危険があるときは、<a href="/#urgent">急ぎのときの連絡先</a>へお電話ください。</p>
+<p class="price">15〜20分・0円</p>
+<p>お申し込み後、24時間以内にメールでお返事します。日時は、お返事のメールで相談して決めます。</p>
+<div class="note"><ul>
+<li>お子さんの名前や診断名は、書かなくて大丈夫です。</li>
+<li>困っている場面は、短く書くだけで大丈夫です。</li>
+<li>送った時点では、ご予約は確定しません。</li>
+<li>ご相談のメールは、連絡や予定の整理に使うAIが読むことがあります（<a href="#privacy">くわしい扱い</a>）。</li>
+</ul></div>
+<div class="note urgent"><p><b>けがや命の危険があるときは、返事を待たずに、<a href="/#urgent">急ぎのときの連絡先</a>へお電話ください。</b>この相談室では、急ぎの対応ができません。</p></div>
+<h2>お申し込みの流れ</h2>
+<ol class="flow">
+<li><b>項目を選ぶ</b><span>お子さんの年齢と、困っていることなどを選びます。</span></li>
+<li><b>メールを送る</b><span>選んだ内容が入ったメールの画面を確かめて、ご自身で送信します。</span></li>
+<li><b>日時を相談する</b><span>24時間以内にお返事し、無料相談の日時をメールで決めます。</span></li>
+</ol>
 <form id="f" novalidate>
 <div id="qs"></div>
 <fieldset><legend><label for="memo">いちばん困っている場面を教えてください</label><span class="opt">書かなくても送れます</span></legend>
-<p class="sub">たとえば「公園から帰るとき、毎回30分ほど泣きます」。お名前、園や学校の名前、診断名は書かなくて大丈夫です。</p>
+<p class="sub">短い文で大丈夫です。たとえば「公園から帰るとき、毎回30分ほど泣きます」。お名前、園や学校の名前、診断名は書かなくて大丈夫です。</p>
 <textarea id="memo" maxlength="300" aria-describedby="cnt"></textarea><p class="sub" id="cnt">300字まで</p></fieldset>
+<details class="more" id="more"><summary>もう少しくわしく伝える<span class="opt">任意</span></summary>
+<p class="sub">選ばなくても送れます。くわしいことは、無料相談の中で伺います。</p>
+<div id="qs2"></div></details>
 <div class="send" id="send">
-<p class="sub">ご相談のメールは、連絡や予定の整理に使うAIが読むことがあります。支援の進め方を、お名前などを伏せて、スーパーバイザー（指導を受けている専門家）に相談することもあります。送った時点では、ご予約は確定しません。続けるかどうかは、無料相談のあとにゆっくり決めてください。</p>
+<p><b>お返事の届き先</b><br>送信に使ったメールアドレスに、お返事します。アドレスは自動で伝わるので、入力はいりません。</p>
+<div id="urg2" class="note urgent" hidden><p><b>「今、危ない」を選んでいます。先にお電話ください。</b></p><ul><li>けが、呼びかけに反応しない：<a href="tel:119">119番</a></li><li>身の危険がある：<a href="tel:110">110番</a></li></ul><p>このメールへの返事は、すぐにはできません。</p></div>
 <p class="err" id="err" role="alert" hidden></p>
-<button type="button" class="btn" id="go">メールの画面を開いて送る</button>
-<p class="sub">選んだ内容が入ったメールの画面が開きます。そのまま送信してください。このページに選んだ内容は残りませんが、お使いのメールの送信済みには残ります。</p>
+<button type="button" class="btn" id="go">メール画面を開いて送信する</button>
+<p class="sub">ボタンを押すと、選んだ内容が入ったメールの画面が開きます。<b>まだ送信は終わっていません。</b>内容を確かめて、メールアプリから送信してください。</p>
 <div id="after" hidden>
 <div class="note"><p><b>まだ送信は終わっていません。</b>開いたメールの画面で、送信を押してください。</p><p>メールの画面が開かないときは、下の文をコピーして、お使いのメールから <b>takukanba@gmail.com</b> へ送ってください。</p></div>
 <pre id="pv"></pre>
 <button type="button" class="btn s" id="cp">この文をコピーする</button>
 <button type="button" class="btn s" id="ca">送り先のアドレスをコピーする</button>
 <p class="sub" id="cpn" role="status"></p>
+<p class="sub">メールを受け取りましたら、24時間以内にお返事します。日時はメールで相談して決めます。お返事が届かないときは、迷惑メールのフォルダをご確認ください。</p>
 </div>
 </div>
 </form>
-<p class="sub" id="plainp" style="margin-top:18px">選ばずに、<a id="plain" href="mailto:takukanba@gmail.com?subject=%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">ふつうのメールで相談する</a>こともできます。送り先は takukanba@gmail.com です。</p>
+<p class="sub" id="plainp" style="margin-top:18px">メールの画面が開かない場合や、選ばずに書きたい場合は、ふつうのメールでもご相談いただけます。<a id="plain" href="mailto:takukanba@gmail.com?subject=%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで相談する</a>（送り先：takukanba@gmail.com）</p>
+<h2>よくあるご質問</h2>
+<div class="faq">
+<details><summary>相談したら、3か月プログラムに申し込まなければいけませんか</summary><p>いいえ。無料相談のあと、ご家庭で考えてから決めていただけます。</p></details>
+<details><summary>診断がなくても相談できますか</summary><p>はい。診断名の有無にかかわらず、ご家庭で困っている場面からご相談いただけます。</p></details>
+<details><summary>何を話せばよいか分かりません</summary><p>お子さんの年齢と、気になっている場面を一つ伝えるだけで大丈夫です。くわしいことは、相談の中で伺います。</p></details>
+<details><summary>無料相談では、どのようなことをしますか</summary><p>困っていることを伺い、この相談室でお力になれるか、次に何をするかをお伝えします。オンライン（Google Meet）で15〜20分お話しします。カメラは切ったままで大丈夫です。</p></details>
+</div>
+<h2 id="privacy">個人情報・相談内容の扱い</h2>
+<p class="sub">ご相談のメールは、連絡や予定の整理に使うAIが読むことがあります。支援の進め方を、お名前などを伏せて、スーパーバイザー（指導を受けている専門家）に相談することもあります。</p>
+<p class="sub">このページに選んだ内容は残りませんが、お使いのメールの送信済みには残ります。</p>
 </div></main>
 <footer class="foot"><div class="wrap">こどもと家族の行動相談室 ・ 横浜市<br><a href="/">トップページへ</a><p style="font-size:12px;margin:8px 0 0">このサイトでは、アクセス状況を知るためにGoogleアナリティクスを使っています。このページで選んだ内容や書いた文は、送られません。</p></div></footer>
 <script>
 {
 const TO='takukanba@gmail.com', SUBJECT='無料相談のお問い合わせ';
-// 質問の追加や言葉の直しは、ここだけを変える。type: one=1つ選ぶ / many=いくつでも
+// 質問の追加や言葉の直しは、ここだけを変える。type: one=1つ選ぶ / many=いくつでも / more:1=「もう少しくわしく」の中に入れる（任意だけ）
 const Q=[
  {id:'age',type:'one',req:1,t:'お子さんの年齢',k:'お子さんの年齢',o:['0歳','1歳','2歳','3歳','4歳','5歳','6歳（入学前）','小1','小2','小3','小4以上']},
  {id:'koto',type:'many',req:1,t:'困っていること',h:'いくつでも選べます',k:'困っていること',o:['切り替え（帰る・やめる・お風呂など）','かんしゃく・大泣き','たたく・かむ・物を投げる','自分をたたく・頭をぶつける','ことば・やりとり','食事','トイレ','着替え・身支度','眠ること','遊び・学び','きょうだい・友だち','園や学校でのこと','保護者のほうが、つかれている','うまく言えないけれど困っている']},
- {id:'freq',type:'one',t:'どのくらいありますか',k:'どのくらい',o:['1日に何回も','ほぼ毎日','週に何回か','ときどき']},
- {id:'since',type:'one',t:'いつごろからですか',k:'いつごろから',o:['この1か月くらいで急に','半年以内','半年より前から','はっきりしない']},
- {id:'kega',type:'one',req:1,t:'けがの心配はありますか',h:'お子さん、ご家族、まわりの人のけがをふくみます',k:'けがの心配',o:['今はない','けがはないが、あぶないことがあった（飛び出しなど）','あざ・すり傷くらい','手当てや受診が要るけががあった','今、危ない']},
- {id:'place',type:'many',req:1,t:'今、通っている所',h:'いくつでも選べます。神庭が勤めている施設をご利用の方は、必ずそれも選んでください',k:'通っている所',o:['園・学校','療育・発達の教室','病院・クリニック','どこにも通っていない','神庭が勤めている施設']},
- {id:'time',type:'many',t:'お話ししやすい時間',h:'日時は、お返事のメールで相談して決めます',k:'話しやすい時間',o:['平日の夜','土曜','日曜','ほかの時間がよい']}
+ {id:'kega',type:'one',req:1,t:'けが・安全面の心配はありますか',h:'お子さん、ご家族、まわりの人のけがをふくみます',k:'けがの心配',o:['今はない','けがはないが、あぶないことがあった（飛び出しなど）','あざ・すり傷くらい','手当てや受診が要るけががあった','今、危ない']},
+ {id:'kinmu',type:'one',req:1,t:'神庭が勤めている施設を利用していますか',h:'ご利用中の方のご相談は、お受けできない決まりです。先に確かめさせてください',k:'神庭の勤務先の利用',o:['利用していない','利用している','分からない']},
+ {id:'time',type:'many',t:'お返事やお話を受けやすい時間',h:'日時は、お返事のメールで相談して決めます',k:'話しやすい時間',o:['平日の夜','土曜','日曜','ほかの時間がよい']},
+ {more:1,id:'freq',type:'one',t:'どのくらいありますか',k:'どのくらい',o:['1日に何回も','ほぼ毎日','週に何回か','ときどき']},
+ {more:1,id:'since',type:'one',t:'いつごろからですか',k:'いつごろから',o:['この1か月くらいで急に','半年以内','半年より前から','はっきりしない']},
+ {more:1,id:'place',type:'many',t:'今、通っている所',h:'いくつでも選べます',k:'通っている所',o:['園・学校','療育・発達の教室','病院・クリニック','どこにも通っていない']}
 ];
 const AGE=['','<p>対象は、おおむね1歳から小学校低学年のお子さんです。対象の外の時は、ほかの相談先をご案内することがあります。</p>'];
 const N={
@@ -111,10 +151,12 @@ const N={
  kega:{'今、危ない':['urgent','<p><b>無料相談の返事を待たずに、先にお電話ください。</b></p><ul><li>命の危険、大きなけが、呼びかけに反応しない：<a href="tel:119">119番</a></li><li>身の危険がある：<a href="tel:110">110番</a></li><li>子どもに手をあげてしまいそう：<a href="tel:189">189</a>（全国共通）</li><li>死にたい気持ちがある：<a href="tel:0120061338">0120-061-338</a>（#いのちSOS、24時間）</li></ul><p>この相談室からの返事は、翌日になることがあります。</p><p>ほかの番号は<a href="/#urgent">急ぎのときの連絡先</a>にあります。</p>'],
   '手当てや受診が要るけががあった':['','<p>けがや体のことは、かかりつけの医療機関にも相談してください。一人では安全に対応できないと考えたときは、お受けせずに、専門の機関をご案内することがあります。</p>']},
  since:{'この1か月くらいで急に':['','<p>急な変化には、痛みや眠りなど、体のことが関わっている場合もあります。かかりつけの小児科にも相談してください。</p>']},
- place:{'神庭が勤めている施設':['','<p><b>この相談室では、神庭が勤めている施設をご利用中の方のご相談はお受けしていません。</b>お子さんの様子を知っている、今の施設の担当者にご相談ください。</p>']}
+ kinmu:{'分からない':['','<p>お受けできるかどうかを、お返事の前に確かめることがあります。このまま送っていただいて大丈夫です。</p>'],'利用している':['','<p><b>この相談室では、神庭が勤めている施設をご利用中の方のご相談はお受けしていません。</b>お子さんの様子を知っている、今の施設の担当者にご相談ください。</p>']}
 };
 const $=i=>document.getElementById(i);
-$('qs').innerHTML=Q.map(q=>`<fieldset id="fs-${q.id}"><legend>${q.t}<span class="${q.req?'req':'opt'}">${q.req?'選んでください':'任意'}</span></legend>${q.h?`<p class="sub">${q.h}</p>`:''}<div class="chips">${q.o.map((o,i)=>`<label><input type="${q.type==='one'?'radio':'checkbox'}" name="${q.id}" id="${q.id}${i}" value="${o}"><span>${o}</span></label>`).join('')}</div><div id="n-${q.id}" aria-live="polite"></div></fieldset>`).join('');
+const draw1=q=>`<fieldset id="fs-${q.id}"><legend>${q.t}<span class="${q.req?'req':'opt'}">${q.req?'選んでください':'任意'}</span></legend>${q.h?`<p class="sub">${q.h}</p>`:''}<div class="chips">${q.o.map((o,i)=>`<label><input type="${q.type==='one'?'radio':'checkbox'}" name="${q.id}" id="${q.id}${i}" value="${o}"><span>${o}</span></label>`).join('')}</div><div id="n-${q.id}" aria-live="polite"></div></fieldset>`;
+$('qs').innerHTML=Q.filter(q=>!q.more).map(draw1).join('');
+$('qs2').innerHTML=Q.filter(q=>q.more).map(draw1).join('');
 const val=id=>[...document.querySelectorAll(`input[name=${id}]:checked`)].map(e=>e.value);
 const subject=()=>(val('kega').includes('今、危ない')?'【至急】':'')+SUBJECT;
 const text=()=>{
@@ -124,10 +166,11 @@ const text=()=>{
 };
 const href=()=>`mailto:${TO}?subject=${encodeURIComponent(subject())}&body=${encodeURIComponent(text().replace(/\n/g,'\r\n'))}`;
 const missing=()=>Q.filter(q=>q.req&&!val(q.id).length);
-const closed=()=>val('place').includes('神庭が勤めている施設');
+const closed=()=>val('kinmu').includes('利用している');
 function draw(){
  for(const id in N){const v=val(id).find(x=>N[id][x]);const n=v&&N[id][v];const b=$('n-'+id);const h=n?`<div class="note ${n[0]}">${n[1]}</div>`:'';if(b.dataset.v!==(v||'')){b.innerHTML=h;b.dataset.v=v||''}}
  $('send').hidden=$('plainp').hidden=closed();
+ $('urg2').hidden=!val('kega').includes('今、危ない');
  $('pv').textContent=text();
  $('cnt').textContent=`あと${300-$('memo').value.length}字`;
  if(!$('err').hidden&&!missing().length)$('err').hidden=true;
@@ -143,6 +186,7 @@ $('go').addEventListener('click',e=>{
  const m=missing();
  if(m.length){e.preventDefault();$('err').textContent='まだ選んでいない所があります：'+m.map(q=>q.t).join('、');$('err').hidden=false;const fs=$('fs-'+m[0].id);fs.scrollIntoView({block:'start'});fs.querySelector('input').focus({preventScroll:true});return}
  draw(); $('after').hidden=false;
+ // contact_form_send は「メール画面を開いた数」。送信や申込の完了数ではない
  // 選んだ内容はリンクに残さず、押した時だけメールを開く（計測に内容を渡さないため）
  if(window.gtag)gtag('event','contact_form_send');
  location.href=href();
